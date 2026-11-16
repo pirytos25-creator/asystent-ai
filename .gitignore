@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+desktop-build/
+release/
+release-*/
+coverage/
+.DS_Store
+*.log
+*.exe
+.env*
+!.env.example
+data/brain-store.json
