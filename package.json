@@ -18,7 +18,8 @@
     "preview": "vite preview",
     "clean": "node -e \"const fs=require('fs'); for (const p of ['dist','server.js']) fs.rmSync(p,{recursive:true,force:true})\"",
     "lint": "tsc --noEmit",
-    "test": "tsx --test src/utils/temporal-memory.test.ts src/utils/graph-layout.test.ts src/utils/extraction-parser.test.ts src/utils/fast-extraction.test.ts"
+    "test": "tsx --test src/utils/temporal-memory.test.ts src/utils/graph-layout.test.ts src/utils/extraction-parser.test.ts src/utils/fast-extraction.test.ts",
+    "build:pages": "vite build -c vite.pages.config.ts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
